@@ -2,5 +2,5 @@ Sport app waarbij sporters een profiel kunnen aanmaken en op basis van de intere
 
 ## Features
 - Filteren
-- Account aanmaken
+- Account aanmaken en wijzigen(?)
 - Like feature
