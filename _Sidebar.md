@@ -2,7 +2,7 @@
 
 ## Concept 🎨
 - [Wireframes](https://github.com/TristanVarewijck/Block-Tech/wiki/Data-Structures:-Objects-and-Arrays)
-- [Jobstories & concept](https://github.com/TristanVarewijck/Block-Tech/wiki/The-Document-Object-Model)
+- [Jobstories & concept](https://github.com/dannyfrelink/Tech3-Team1/wiki/Concept)
 
 ## Topics 🌵
 - [Minify assets](https://github.com/dannyfrelink/Tech3-Team1/wiki/Minify-assets-that-get-send-to-the-client-~-Danny)
