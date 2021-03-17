@@ -1,4 +1,4 @@
-[Tristan's Wiki](https://github.com/TristanVarewijck/Block-Tech/wiki)
+Home
 
 ## Concept 🎨
 - [Objects and Arrays](https://github.com/TristanVarewijck/Block-Tech/wiki/Data-Structures:-Objects-and-Arrays)
