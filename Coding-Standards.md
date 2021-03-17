@@ -1,4 +1,4 @@
-JavaScript schrijven wij in camelCase en in de Engelse taal
+JavaScript schrijven wij in camelCase en in de Engelse taal. Hiernaast maken wij gebruik van de volgende linter eigenschappen:
 
 ```json
 {
