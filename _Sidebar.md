@@ -5,6 +5,9 @@
 - [Concept](https://github.com/dannyfrelink/Tech3-Team1/wiki/Concept)
 - [Wireframes](https://github.com/TristanVarewijck/Block-Tech/wiki/Data-Structures:-Objects-and-Arrays)
 
+## Code standards
+- 
+
 ## Topics 🌵
 - [Minify assets that get send to the client](https://github.com/dannyfrelink/Tech3-Team1/wiki/Minify-assets-that-get-send-to-the-client-~-Danny)
 - [Build and structure your node.js application (MVC Model)](https://github.com/dannyfrelink/Tech3-Team1/wiki/%231---Build-and-structure-your-node.js-application-(MVC-Model))
