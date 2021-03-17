@@ -1,7 +1,7 @@
 [HOMEPAGE](https://github.com/dannyfrelink/Tech3-Team1/wiki)
 
 ## Concept 🎨
-- 
+- [Job Stories](https://github.com/dannyfrelink/Tech3-Team1/wiki/Job-Stories)
 - [Concept](https://github.com/dannyfrelink/Tech3-Team1/wiki/Concept)
 - [Wireframes](https://github.com/TristanVarewijck/Block-Tech/wiki/Data-Structures:-Objects-and-Arrays)
 
