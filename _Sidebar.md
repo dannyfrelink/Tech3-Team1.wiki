@@ -6,7 +6,7 @@
 - [Wireframes](https://github.com/TristanVarewijck/Block-Tech/wiki/Data-Structures:-Objects-and-Arrays)
 
 ## Code standards
-- 
+- [Code Standards](https://github.com/dannyfrelink/Tech3-Team1/wiki/Code-Standards)
 
 ## Topics 🌵
 - [Minify assets that get send to the client](https://github.com/dannyfrelink/Tech3-Team1/wiki/Minify-assets-that-get-send-to-the-client-~-Danny)
