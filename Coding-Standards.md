@@ -1,3 +1,7 @@
+Hoe schrijven we onze variabelen, functions, etc. (camelCase of CAPS)?
+
+Formatter?
+
 ```json
 {
 	"env": {
