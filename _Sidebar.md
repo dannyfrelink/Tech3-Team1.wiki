@@ -6,7 +6,7 @@
 
 ## Topics 🌵
 - [Minify assets](https://github.com/dannyfrelink/Tech3-Team1/wiki/Minify-assets-that-get-send-to-the-client-~-Danny)
-- [Git strategy]()
+- [](https://github.com/dannyfrelink/Tech3-Team1/wiki/%231---Build-and-structure-your-node.js-application-(MVC-Model))
 - [The world of development tooling]()
 - [Pre-processors and Post Processors](https://github.com/dannyfrelink/Tech3-Team1/wiki/Pre-processors-and-Post-Processors)
 
