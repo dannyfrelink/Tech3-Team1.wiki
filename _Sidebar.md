@@ -6,7 +6,7 @@ Home
 - [JavaScript and the Browser](https://github.com/TristanVarewijck/Block-Tech/wiki/JavaScript-and-the-Browser)
 
 ## Topics 🌵
-- [Template engines](https://github.com/TristanVarewijck/Block-Tech/wiki/Template-engines)
+- [Minify assets](https://github.com/dannyfrelink/Tech3-Team1/wiki/Minify-assets-that-get-send-to-the-client-~-Danny)
 - [Git strategy](https://github.com/TristanVarewijck/Block-Tech/wiki/Git-Strategie---back-end-week-2)
 - [The world of development tooling](https://github.com/TristanVarewijck/Block-Tech/wiki/The-world-of-development-tooling)
 - [Pre-processors and Post Processors](https://github.com/TristanVarewijck/Block-Tech/wiki/Linters-&-Formatters)
