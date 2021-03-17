@@ -1,6 +1,4 @@
-Hoe schrijven we onze variabelen, functions, etc. (camelCase of CAPS)?
-
-Formatter?
+JavaScript schrijven wij in camelCase en in de Engelse taal
 
 ```json
 {
