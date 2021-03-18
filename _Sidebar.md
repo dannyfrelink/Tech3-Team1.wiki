@@ -4,6 +4,7 @@
 - [Job Stories](https://github.com/dannyfrelink/Tech3-Team1/wiki/Job-Stories)
 - [Concept](https://github.com/dannyfrelink/Tech3-Team1/wiki/Concept)
 - [Wireframes](https://github.com/dannyfrelink/Tech3-Team1/wiki/Wireframes-&-process)
+- [Style Guide](https://github.com/dannyfrelink/Tech3-Team1/wiki/Style-Guide)
 
 ## Code Standards
 - [Code Standards](https://github.com/dannyfrelink/Tech3-Team1/wiki/Code-Standards)
