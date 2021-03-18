@@ -1,3 +1,5 @@
+~ Danny Frelink
+
 ## Code standards
 
 - Javascript schrijven wij in camelCase en in de Engelse taal;
