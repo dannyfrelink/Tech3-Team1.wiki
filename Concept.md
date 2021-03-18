@@ -1,3 +1,5 @@
+~ Danny Frelink
+
 ## Concept omschrijving
 
 Voor ons concept hebben wij besloten om ons te richten op de doelgroep _Sporters_. Er zijn veel sporters die niemand hebben om samen mee te sporten, maar het wel heel leuk zouden vinden om het samen te doen. Om deze reden lijkt het ons leuk om mensen te laten matchen op dezelfde sportinteresses, zodat zij in de toekomst samen zouden kunnen sporten.
