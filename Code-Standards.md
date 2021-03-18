@@ -5,7 +5,8 @@
 - We gebruiken indents van 1 default tab (grootte van 4 spaties);
 - We sluiten iedere regel af met een punt-komma;
 - Functies hebben hun openingshaakjes {} op dezelfde regel;
-- We maken gebruik van enkele quotes.
+- We maken gebruik van enkele quotes;
+- We gebruiken EJS als onze Template Engine.
 
 Om ervoor te zorgen dat bovenstaande code standaarden allemaal nageleefd worden, maken wij gebruik van het volgende linter bestand:
 
