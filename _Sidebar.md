@@ -5,7 +5,7 @@
 - [Concept](https://github.com/dannyfrelink/Tech3-Team1/wiki/Concept)
 - [Wireframes](https://github.com/dannyfrelink/Tech3-Team1/wiki/Wireframes-&-process)
 
-## Code standards
+## Code Standards
 - [Code Standards](https://github.com/dannyfrelink/Tech3-Team1/wiki/Code-Standards)
 
 ## Topics 🌵
