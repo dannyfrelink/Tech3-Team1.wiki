@@ -11,7 +11,7 @@
 
 ## Topics 🌵
 - [Minify assets that get send to the client](https://github.com/dannyfrelink/Tech3-Team1/wiki/Minify-assets-that-get-send-to-the-client-~-Daan)
-- [Work on proper error handling](https://github.com/dannyfrelink/Tech3-Team1/wiki/Work-on-proper-error-handling-~-Danny)
+- [Work on proper error handling](https://github.com/dannyfrelink/Tech3-Team1/wiki/Work-on-proper-error-handling)
 - [Pre-processors and Post Processors](https://github.com/dannyfrelink/Tech3-Team1/wiki/Pre-processors-and-Post-Processors)
 - [Use helmet to set HTTP Headers](https://github.com/dannyfrelink/Tech3-Team1/wiki/Topic-%237---Use-helmet-to-set-HTTP-Headers,-tom)
 - [Implement Unit Testing](https://github.com/dannyfrelink/Tech3-Team1/wiki/Implement-Unit-Testing)
