@@ -25,5 +25,24 @@ finally {
 }
 ```
 
+## Uitwerkingen in project
+
+Voor ons project heb ik ervoor gekozen om in mijn routes een try statement toe te voegen voor error handling. Hierbij heb ik een try en catch blok gebruikt en het finally blok achterwege gelaten. Wanneer er dus binnen mijn try blok een fout plaats vindt, komt er een error melding die er als volgt uitziet: 'Error: <error melding hier>'. Hieronder is een voorbeeld te zien van de code die ik heb gebruikt in mijn route.
+
+```js
+try {
+	personalDB = await personal.findOne({}, { sort: { _id: -1 }, limit: 1 });
+	const img = personalDB.document.image;
+
+	const document = { 'image': img, 'name': req.body.name, 'countries': req.body.countries, 'gender': req.body.gender, etc. };
+	await personal.updateOne({}, {$set: { document }});
+
+	personalDB = await personal.findOne({}, { sort: { _id: -1 }, limit: 1 });
+}
+catch (error) {
+	console.error('Error:', error);
+}
+```
+
 ## Bron
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/try...catch
