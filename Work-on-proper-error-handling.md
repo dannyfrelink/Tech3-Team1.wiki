@@ -1,3 +1,5 @@
+~ Danny
+
 ## Try statement
 
 Error handling kan worden toegevoegd door gebruik te maken van van een try statement. Bij een try statement moet er altijd gebruik worden gemaakt van in ieder geval een _try blok_ én een _catch blok_ of een _finally blok_. In een try blok moet in ieder geval één statement toegevoegd zijn om uit te voeren. Dit geeft dus drie mogelijke manieren voor de statement:
