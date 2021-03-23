@@ -8,6 +8,10 @@
 
 ## Features
 - [Profiel aanmaken](https://github.com/dannyfrelink/Tech3-Team1/wiki/Profiel-aanmaken)
+- Feature Tristan
+- Feature Kathleen
+- Feature Tom
+- Feature Daan
 
 ## Code Standards
 - [Code Standards](https://github.com/dannyfrelink/Tech3-Team1/wiki/Code-Standards)
