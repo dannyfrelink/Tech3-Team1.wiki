@@ -6,14 +6,14 @@
 - [Wireframes](https://github.com/dannyfrelink/Tech3-Team1/wiki/Wireframes-&-process)
 - [Style Guide](https://github.com/dannyfrelink/Tech3-Team1/wiki/Style-Guide)
 
-## Features
+## Features 🧑‍💻 
 - [Profiel aanmaken](https://github.com/dannyfrelink/Tech3-Team1/wiki/Profiel-aanmaken)
 - Feature Tristan
 - Feature Kathleen
 - Feature Tom
 - Feature Daan
 
-## Code Standards
+## Code Standards 👨‍💻 
 - [Code Standards](https://github.com/dannyfrelink/Tech3-Team1/wiki/Code-Standards)
 
 ## Topics 🌵
