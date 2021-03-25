@@ -68,6 +68,8 @@ De meest 'powerfull' features van sass zijn:
 ### Conclusie 
 
 Sass heeft een hele goede indruk op me achtergelaten dit komt door de makkelijke en duidelijke syntax na lezen van de documentatie heb ik namelijk al het gevoel dat ik dit goed kan gaan gebruiken voor het project. Daarnaast zijn de features die Sass heeft naar mijn mening een goede aanvulling op normale css en is hier genoeg over te vinden in de documentatie. 
+
+## Stylus
  
 
 
