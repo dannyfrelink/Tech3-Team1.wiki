@@ -1,14 +1,14 @@
 ~ Tristan Varewijck
 
-## Pre-processors and Post Processors with css
+# Pre-processors and Post Processors with css
 _You can use node.js to build an 'asset pipeline'. Have a look at some preprocessors like sass, postcss or anything similar and implement those into the team project._
 
 ## Pre-processors 
 Een pre-processor is een programma waarmee je op een efficiënte manier css kan schrijven. Het kan namelijk voorkomen dat je veel de zelfde code typt in een project waardoor het voelt alsof je veel herhaaldelijke code schrijft. (wat vaak uiteindelijk dus ook zo is) Zo een pre-processor heeft een eigen syntax maar heeft zijn syntax die wordt 'gecompiled' tot normale css zodat browser dit ook kunnen lezen. Veel pre processors komen met extra functies die je eigenlijk alleen in programmeer talen ziet, zoals: variables, loops, functions en mixins binnen css, waardoor het voelt dat je met een programmeer taal bezig bent. 
 
-Om te bepalen welke pre-processor het beste is heb ik de drie populairste onderzocht en dat zijn: Sass, Less en Stylus. 
+Om te bepalen welke pre-processor het beste is heb ik de 2 populairste onderzocht en dat zijn: Sass en Stylus. 
 
-### 1. Sass
+## Sass
 Sass is de oudste pre-processor die er is en zorgt ervoor dat front-end developers onder andere if/else statements, for/while/each loops en inheritance kunnen gebruiken in hun css zodat ze nog complexere styling kunnen maken. 
 Binnen Sass heb je de keuze in 2 verschillende extensies namelijk: .sass en .scss. De .sass extensie gebruikt de oudere syntax van sass maar ik ook de meest gebruikte daarnaast heb je dus .scss die een nieuwere syntax gebruikt maar die niet heel veel afwijkt dus de keuze ligt echt bij jezelf. 
 
@@ -35,46 +35,40 @@ $primary-bg: yellow
 body
   color: $primary-color
   background: $primary-bg
-```
-.sass ziet er naar mijn mening cleaner uit omdat het gemis van } en ; juist goed is. Het nadeel dat ik hiermee heb is de gewenning van het gebruik ervan. 
+``` 
+Dit ziet er naar mijn mening cleaner uit omdat het gemis van } en ; juist goed is. Het nadeel dat ik hiermee heb is de gewenning van het gebruik ervan. 
+
 .css
 ```
 body {
-  color:seashell;
+  color: seashell;
   background: darkslategrey;
 }
 ```
 En natuurlijk normale css. 
 
-## Main features 
-De meest 'powerfull' features van sass zijn: 
+### Main features 
+De meest 'powerfull' features van sass zijn:
+( voor meer uitleg over deze features bekijk [Sass: Sass Basics Guide](https://sass-lang.com/guide) )
+
 - Variables 
 
-Voorbeeld: 
-
-- Nesting 
-
-Voorbeeld: 
+- Nesting
 
 - Partials
 
-Voorbeeld: 
-
 - Modules
-
-Voorbeeld: 
 
 - Mixins
 
-Voorbeeld: 
-
 - Extend/Inheritance
-
-Voorbeeld: 
 
 - Operators 
 
-Voorbeeld: 
+### Conclusie 
+
+Sass heeft een hele goede indruk op me achtergelaten dit komt door de makkelijke en duidelijke syntax na lezen van de documentatie heb ik namelijk al het gevoel dat ik dit goed kan gaan gebruiken voor het project. Daarnaast zijn de features die Sass heeft naar mijn mening een goede aanvulling op normale css en is hier genoeg over te vinden in de documentatie. 
+ 
 
 
 
