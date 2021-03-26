@@ -10,9 +10,11 @@ _You can use node.js to build an 'asset pipeline'. Have a look at some preproces
   - [Main Features Sass](#Main-features-Sass)
 - [Less](#Less)
   - [Main Features Less](#Main-features-Less)
+  - [Before and after Less](#Before-and-after-Less)
+  - [The big difference](#The-big-difference)
 - [Conclusie](#Conclusie)
 - [Post-processors](#Post-processors)
-   - [Before and after](#Before-and-after)
+   - [Before and after post-processing](#Before-and-after-post-processing)
 - [Resources](#Resources)
 
 ***
@@ -221,7 +223,10 @@ Ook met Less kan je stukken css schrijven die je op ieder moment in een ander of
 ```
 
 ## The big difference 
-_The real differences are found instead in the logical functions: LESS gives users the opportunity to only activate mixins when specific situations occur. This is a helpful feature, but it represents the extent of logical links in LESS. SASS, on the other hand, offers loops and case distinctions as known from programming languages._
+_The real differences are found instead in the logical functions: LESS gives users the opportunity to only activate mixins when specific situations occur. This is a helpful feature, but it represents the extent of logical links in LESS. SASS, on the other hand, offers loops and case distinctions as known from programming languages._ (Digital Guid ionos)
+
+## Before and after Less
+De code hieronder komt uit het team project van 'block tech' 
 
 # Conclusie
 Ik vind de Less documentatie duidelijker en uitgebreider maar dat neemt niks weg van Sass. Sass is namelijk populairder waardoor er iets meer over te vinden is. Voor het project maakt het niet veel uit wat ik gebruik terwijl de keuze wel meer bij Less ligt, omdat Sass al door iedereen wordt gebruikt lijkt het me leuk om dan juist Less te gebruiken. Als aanvulling vind ik de syntax van Less iets meer 'down to earth' 
@@ -233,8 +238,8 @@ Nadat je, je css heb geschreven kan je ervoor kiezen om het te pre-processen doo
 Populaire Post processors zijn: [Pleeease](http://pleeease.io/), [CssNext](https://cssnext.github.io/) en [Bless](https://bestwebhostingaustralia.org/blesscss/).
 Voor dit project zal ik de Pleeease processor gebruiken, omdat die het populairst is. 
 
-## Before and after
-Hieronder zie je de css voordat **pleeease** gebruikt is en nadat **pleeease** gebruikt is. 
+## Before and after post processing
+Hieronder zie je de css voordat **pleeease** gebruikt is en nadat **pleeease** gebruikt is. De code die te zien is komt uit het team project van 'block tech'.
 
 **Before:** 
 
