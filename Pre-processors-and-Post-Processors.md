@@ -1,16 +1,30 @@
 ~ Tristan Varewijck
 
-# Pre-processors and Post Processors with css
+# Topic
+**Pre-processors and Post Processors with css** <br>
 _You can use node.js to build an 'asset pipeline'. Have a look at some preprocessors like sass, postcss or anything similar and implement those into the team project._
 
-## Pre-processors 
-Een pre-processor is een programma waarmee je op een efficiënte manier css kan schrijven. Het kan namelijk voorkomen dat je veel de zelfde code typt in een project waardoor het voelt alsof je veel herhaaldelijke code schrijft. (wat vaak uiteindelijk dus ook zo is) Zo een pre-processor heeft een eigen syntax maar heeft zijn syntax die wordt 'gecompiled' tot normale css zodat browser dit ook kunnen lezen. Veel pre processors komen met extra functies die je eigenlijk alleen in programmeer talen ziet, zoals: variables, loops, functions en mixins binnen css, waardoor het voelt dat je met een programmeer taal bezig bent. 
+# Table of contents
+- [Pre-processors](#Pre-processors)
+- [Sass](#Sass)
+  - [Main Features Sass](#Main-features-Sass)
+- [Less](#Less)
+  - [Main Features Less](#Main-features-Less)
+- [Conclusie](#Conclusie)
+- [Post-processors](#Post-processors)
+   - [Before and after](#Before-and-after)
+- [Resources](#Resources)
 
-Om te bepalen welke pre-processor het beste is heb ik de 2 populairste onderzocht en dat zijn: Sass en Stylus. 
+***
 
-## Sass
+# Pre-processors 
+Een pre-processor is een programma waarmee je op een efficiënte manier css kan schrijven. Het kan voorkomen dat je veel de zelfde code typt in een project waardoor het voelt alsof je veel herhaaldelijke code schrijft. (wat vaak dus ook zo is) Zo een pre-processor heeft een eigen syntax die wordt 'gecompiled' tot normale css zodat browsers dit ook kunnen lezen. Veel pre-processors komen met extra functies die je eigenlijk alleen in programmeer talen ziet, zoals: variables, loops, functions en mixins binnen css, waardoor het voelt alsof je met een programmeer taal bezig bent. 
+
+Om te bepalen welke pre-processor het beste is heb ik de 2 populairste onderzocht en dat zijn: Sass en Less. 
+
+# Sass
 Sass is de oudste pre-processor die er is en zorgt ervoor dat front-end developers onder andere if/else statements, for/while/each loops en inheritance kunnen gebruiken in hun css zodat ze nog complexere styling kunnen maken. 
-Binnen Sass heb je de keuze in 2 verschillende extensies namelijk: .sass en .scss. De .sass extensie gebruikt de oudere syntax van sass maar ik ook de meest gebruikte daarnaast heb je dus .scss die een nieuwere syntax gebruikt maar die niet heel veel afwijkt dus de keuze ligt echt bij jezelf. Een feitje over Sass is dat het gebouwd is met Ruby. 
+Binnen Sass heb je de keuze in 2 verschillende extensies namelijk: .sass en .scss. De .sass extensie gebruikt de oudere syntax van sass maar is ook de meest gebruikte. Daarnaast heb je .scss die een nieuwere syntax gebruikt maar die niet heel veel afwijkt. Dus de keuze ligt echt bij jezelf een feitje over Sass is dat het gebouwd is met Ruby. 
 
 Ik zal nu een aantal code blokken laten zien die het verschil tonen tussen: .sass, .scss en .css. 
 
@@ -25,7 +39,7 @@ body {
 }
 ```
 Het gebruik van { en ; komt voor bij .scss waardoor het meer op de syntax van normale css lijkt. 
-Er word gebruik van gemaakt van variables wat een functie is van sass waarmee je veel voorkomende kleuren op kan slaan en je niet telkens de hex codes hoef op te schrijven. 
+Er word gebruik van gemaakt van variables, wat een functie is van sass. Hiermee kan je bijvoorbeeld veel voorkomende kleuren opslaan zodat je niet telkens de hex codes op hoef te schrijven. 
 
 **.sass** 
 ``` 
@@ -36,7 +50,7 @@ body
   color: $primary-color
   background: $primary-bg
 ``` 
-Dit ziet er naar mijn mening cleaner uit omdat het gemis van } en ; juist goed is. Het nadeel dat ik hiermee heb is de gewenning van het gebruik ervan. 
+Dit ziet er naar mijn mening cleaner uit door het gemis van } en ;. Het nadeel dat ik hiermee heb is de gewenning van het gebruik ervan. 
 
 **.css**
 ```
@@ -47,11 +61,13 @@ body {
 ```
 En natuurlijk normale css. 
 
-### Main features 
+## Main features Sass 
 De meest 'powerfull' features van sass zijn:
 ( voor meer uitleg over deze features bekijk [Sass: Sass Basics Guide](https://sass-lang.com/guide) )
 
 - Variables 
+
+Je kan variabele een standaard waarde geven die je later kan gebruiken in je code zodat je niet telkens herhaaldelijke syntax hoeft te schrijven.
 ```
 $font-stack:    Helvetica, sans-serif;
 $primary-color: #333;
@@ -62,6 +78,8 @@ body {
 }
 ```
 - Nesting
+
+Met nesting kan je HTML elementen die in elkaar zitten apart stylen.  
 ```
 nav {
   width: 100%; 
@@ -73,11 +91,11 @@ nav {
 ```
 - Partials
 
-Met Sass kan je kleine je, je css opsplitsen in kleine stukjes en die includen op plekken waar je ze nodig zal hebben dit werkt vergelijkend op de manier dat je met een template engine zoals pug of ejs een stukje HTML kan schrijven en die in de index kan inladen. Omdat dit HTML is dat vaker terugkomt. De styling voor de footer zal bijvoorbeeld in een aparte file kunnen genaamd: `_footer.scss`
+Met Sass kan je css opsplitsen in kleine stukjes en die 'includen' op plekken waar je ze hebt dit werkt vergelijkend op de manier dat je met een template engine zoals pug of ejs een stukje HTML kan schrijven en die in de index.html kan inladen. Omdat dit HTML is dat vaker terugkomt. De styling voor de footer zal bijvoorbeeld in een aparte file kunnen genaamd: `_footer.scss`
 
 - Mixins
 
-Met mixins kan je code die bijvoorbeeld een webkit nodig hebben om het goed te doen op meerdere browsers aan een @mixin koppelen in dit geval heet de mixin transform met de parameter $property. Op de .box word deze mixin toegevoegd met @include en wordt de parameter vervangen door de property rotate.
+Met Mixins kan je code die bijvoorbeeld een webkit nodig hebben om het goed te doen op meerdere browsers aan een @mixin koppelen in dit geval heet de Mixin transform met de parameter $property. Op de .box word deze mixin toegevoegd met @include en wordt de parameter vervangen door de property rotate.
 ```
 @mixin transform($property) {
   -webkit-transform: $property;
@@ -96,12 +114,8 @@ article[role="main"] {
 }
 ```
 
-### Conclusie 
-
-Sass heeft een hele goede indruk op me achtergelaten dit komt door de makkelijke en duidelijke syntax na lezen van de documentatie heb ik namelijk al het gevoel dat ik dit goed kan gaan gebruiken voor het project. Daarnaast zijn de features die Sass heeft naar mijn mening een goede aanvulling op normale css en is hier genoeg over te vinden in de documentatie. 
-
-## Less
-Less is een pre-processor geinspireerd door Sass de twee lijken ook erg op elkaar en werken ook vrij wel hetzelfde. Less is gemaakt met JavaScript inplaats van Ruby. Je kan Less installeren via node.js of via een stylesheet link van de browser. 
+# Less
+Less is een pre-processor geïnspireerd door Sass de twee lijken ook erg op elkaar en werken ook vrij wel hetzelfde. Less is gemaakt met JavaScript inplaats van Ruby. Je kan Less installeren via node.js of via een stylesheet link van de browser. 
 
 Hieronder een syntax voorbeeld. Let op hoe erg dit op Sass (scss) lijkt. 
 
@@ -136,11 +150,13 @@ body {
 }
 ```
 
-## main features
+## Main features Less
 Omdat Sass erg lijkt op Less maakt het niet erg uit wat je kiest. Alle features die Sass heeft, heeft Less namelijk ook. <br> 
 Deze features staan beschreven op: [Less documentation](http://lesscss.org/)
 
-- Variables 
+- Variables
+ 
+Net zoals bij Sass kan je variables maken die je later weer kan gebruiken.
 ```
 @width: 10px;
 @height: @width + 10px;
@@ -152,7 +168,7 @@ Deze features staan beschreven op: [Less documentation](http://lesscss.org/)
 ```
 - Mixins
 
-Bij Less werkt een mixin veel simpeler je kan namelijk een class maken wat dan dus een mixin is en die gewoon includen door de class name met () te schrijven op de plek waar je deze wilt gebruiken. 
+Bij Less werkt een mixin veel simpeler je kan namelijk een class maken wat dan dus een mixin is en die gewoon includen door de class naam met () te schrijven op de plek waar je deze wilt gebruiken. 
 ```
 .bordered {
   border-top: dotted 1px black;
@@ -166,6 +182,8 @@ Bij Less werkt een mixin veel simpeler je kan namelijk een class maken wat dan d
 
 ``` 
 - Nesting
+
+Nesting werkt net als bij Sass hetzelfde.
 ```
 #header {
   color: black;
@@ -202,24 +220,25 @@ Ook met Less kan je stukken css schrijven die je op ieder moment in een ander of
 @import "typo.css";
 ```
 
-### The big difference 
+## The big difference 
 _The real differences are found instead in the logical functions: LESS gives users the opportunity to only activate mixins when specific situations occur. This is a helpful feature, but it represents the extent of logical links in LESS. SASS, on the other hand, offers loops and case distinctions as known from programming languages._
 
-## Conclusie
-Ik vind de Less documentatie duidelijker en uitgebreider maar dat neemt niks weg van Sass. Sass is namelijk populairder waardoor er iets meer over te vinden is. Voor het project maakt het me niet veel uit wat ik gebruik terwijl de neiging wel meer bij Less ligt omdat Sass al door iedereen wordt gebruikt lijkt het me leuk om dan juist Less te gebruiken. Als aanvulling vind ik de syntax van Less iets meer 'down to earth' 
+# Conclusie
+Ik vind de Less documentatie duidelijker en uitgebreider maar dat neemt niks weg van Sass. Sass is namelijk populairder waardoor er iets meer over te vinden is. Voor het project maakt het niet veel uit wat ik gebruik terwijl de keuze wel meer bij Less ligt, omdat Sass al door iedereen wordt gebruikt lijkt het me leuk om dan juist Less te gebruiken. Als aanvulling vind ik de syntax van Less iets meer 'down to earth' 
 Zoals het gebruik van Mixins lijkt bij Less echt super makkelijk doordat je dus gewoon een class kan maken die je later gewoon kan toevoegen waar je zelf wilt. 
 
-## Post Processors
-Nadat je, je css heb geschreven kan je ervoor kiezen om het te pre-processen doormiddel van Sass of Less. Wanneer je dat hebt gedaan heb je de optie om je code door een Post-processor te halen die zorgt er namelijk voor dat je code volledig up to date met de beste browser support dit doet hij onder andere door het toevoegen van webkits en kortere code die sneller en beter gelezen worden door de browsers. Het past je code niet aan maar het verbeterd het juist.
+# Post Processors
+Nadat je, je css heb geschreven kan je ervoor kiezen om het te pre-processen doormiddel van Sass of Less. Wanneer je dat hebt gedaan heb je de optie om je code door een post-processor te halen die er voor zorgt dat je code volledig up to date is met de beste browser support dit doet hij onder andere door het toevoegen van webkits en kortere code die sneller en beter gelezen wordt door browsers. Het past je code niet aan maar het verbeterd het juist.
 
 Populaire Post processors zijn: [Pleeease](http://pleeease.io/), [CssNext](https://cssnext.github.io/) en [Bless](https://bestwebhostingaustralia.org/blesscss/).
-Voor dit project zal ik de Pleeease processor gebruiken omdat die het populairst is. 
+Voor dit project zal ik de Pleeease processor gebruiken, omdat die het populairst is. 
 
-Hieronder zie je de css voordat pleeease gebruikt is en nadat pleeease gebruikt is. 
+## Before and after
+Hieronder zie je de css voordat **pleeease** gebruikt is en nadat **pleeease** gebruikt is. 
 
-**Voor:** 
+**Before:** 
 
-**Na:** 
+**After:** 
 
  
 ## Resources
