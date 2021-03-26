@@ -148,8 +148,10 @@ Ik vind de Less documentatie duidelijker en uitgebreider maar dat neemt niks weg
 ## Post Processors
 Nadat je, je css heb geschreven kan je ervoor kiezen om het te pre-processen doormiddel van Sass of Less. Wanneer je dat hebt gedaan heb je de optie om je code door een Post-processor te halen die zorgt er namelijk voor dat je code volledig up to date met de beste browser support dit doet hij onder andere door het toevoegen van webkits en kortere code die sneller en beter gelezen worden door de browsers. Het past je code niet aan maar het verbeterd het juist.
 
-Populaire Post processors zijn: Pleeease, CssNext en Bless. <br>
-Voor dit project zal ik de Pleeease processor gebruiken omdat, dat de populairst is. 
+Populaire Post processors zijn: [Pleeease](http://pleeease.io/), [CssNext](https://cssnext.github.io/) en [Bless](https://bestwebhostingaustralia.org/blesscss/).
+Voor dit project zal ik de Pleeease processor gebruiken omdat die het populairst is. 
+
+Hieronder zie je de css voordat pleeease gebruikt is en nadat pleeease gebruikt is. 
 
 **Voor:** 
 
