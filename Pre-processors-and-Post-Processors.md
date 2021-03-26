@@ -72,18 +72,28 @@ nav {
   }
 ```
 - Partials
+
 Met Sass kan je kleine je, je css opsplitsen in kleine stukjes en die includen op plekken waar je ze nodig zal hebben dit werkt vergelijkend op de manier dat je met een template engine zoals pug of ejs een stukje HTML kan schrijven en die in de index kan inladen. Omdat dit HTML is dat vaker terugkomt. De styling voor de footer zal bijvoorbeeld in een aparte file kunnen genaamd: `_footer.scss`
-- Functions
-```
-```
+
 - Mixins
+
+Met mixins kan je code die bijvoorbeeld een webkit nodig hebben om het goed te doen op meerdere browsers aan een @mixin koppelen in dit geval heet de mixin transform met de parameter $property. Op de .box word deze mixin toegevoegd met @include en wordt de parameter vervangen door de property rotate.
 ```
+@mixin transform($property) {
+  -webkit-transform: $property;
+  -ms-transform: $property;
+  transform: $property;
+}
+.box { @include transform(rotate(30deg)); }
 ```
 - Operators
+
+De operators kan je op vele manieren gebruiken in dit geval is het gebruikt om de width te bereken. Maar je zou bijvoorbeeld ook kleur waardes kunnen berekenen.
 ```
-``` 
-- Scope
-```
+article[role="main"] {
+  float: left;
+  width: 600px / 960px * 100%;
+}
 ```
 
 ### Conclusie 
@@ -141,7 +151,19 @@ Deze features staan beschreven op: [Less documentation](http://lesscss.org/)
 }
 ```
 - Mixins
+
+Bij Less werkt een mixin veel simpeler je kan namelijk een class maken wat dan dus een mixin is en die gewoon includen door de class name met () te schrijven op de plek waar je deze wilt gebruiken. 
 ```
+.bordered {
+  border-top: dotted 1px black;
+  border-bottom: solid 2px black;
+}
+
+#menu a {
+  color: #111;
+  .bordered();
+}
+
 ``` 
 - Nesting
 ```
@@ -152,12 +174,15 @@ Deze features staan beschreven op: [Less documentation](http://lesscss.org/)
   }
 ``` 
 - Operators 
+
+Ook met Less kan je operators gebruiken om kleuren, nummer en variabelen te manipuleren. 
 ```
-```
-- Function 
-```
+// numbers are converted into the same units
+@conversion-1: 5cm + 10mm; // result is 6cm
+@conversion-2: 2 - 3cm - 5mm; // result is -1.5cm
 ```
 - Scope
+
 Net zo als bij Javascript heb je de opties voor global en local scope dit is goed te zien in het volgende voorbeeld: 
 ```
 @var: red;
@@ -170,6 +195,7 @@ Net zo als bij Javascript heb je de opties voor global en local scope dit is goe
 }
 ```
 - importing/partials
+
 Ook met Less kan je stukken css schrijven die je op ieder moment in een ander of het zelfde file kan inladen dit kan doormiddel door: 
 ```
 @import "library"; // library.less
@@ -179,8 +205,9 @@ Ook met Less kan je stukken css schrijven die je op ieder moment in een ander of
 ### The big difference 
 _The real differences are found instead in the logical functions: LESS gives users the opportunity to only activate mixins when specific situations occur. This is a helpful feature, but it represents the extent of logical links in LESS. SASS, on the other hand, offers loops and case distinctions as known from programming languages._
 
-### Conclusie
-Ik vind de Less documentatie duidelijker en uitgebreider maar dat neemt niks weg van Sass. Sass is namelijk populairder waardoor er iets meer over te vinden is. Voor het project maakt het me niet veel uit wat ik gebruik terwijl de neiging wel meer bij Less ligt omdat Sass al door iedereen wordt gebruikt lijkt het me leuk om dan juist Less te gebruiken. 
+## Conclusie
+Ik vind de Less documentatie duidelijker en uitgebreider maar dat neemt niks weg van Sass. Sass is namelijk populairder waardoor er iets meer over te vinden is. Voor het project maakt het me niet veel uit wat ik gebruik terwijl de neiging wel meer bij Less ligt omdat Sass al door iedereen wordt gebruikt lijkt het me leuk om dan juist Less te gebruiken. Als aanvulling vind ik de syntax van Less iets meer 'down to earth' 
+Zoals het gebruik van Mixins lijkt bij Less echt super makkelijk doordat je dus gewoon een class kan maken die je later gewoon kan toevoegen waar je zelf wilt. 
 
 ## Post Processors
 Nadat je, je css heb geschreven kan je ervoor kiezen om het te pre-processen doormiddel van Sass of Less. Wanneer je dat hebt gedaan heb je de optie om je code door een Post-processor te halen die zorgt er namelijk voor dat je code volledig up to date met de beste browser support dit doet hij onder andere door het toevoegen van webkits en kortere code die sneller en beter gelezen worden door de browsers. Het past je code niet aan maar het verbeterd het juist.
