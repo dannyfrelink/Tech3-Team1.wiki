@@ -53,13 +53,26 @@ De meest 'powerfull' features van sass zijn:
 
 - Variables 
 ```
+$font-stack:    Helvetica, sans-serif;
+$primary-color: #333;
+
+body {
+  font: 100% $font-stack;
+  color: $primary-color;
+}
 ```
 - Nesting
 ```
+nav {
+  width: 100%; 
+      ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+  }
 ```
 - Partials
-```
-```
+Met Sass kan je kleine je, je css opsplitsen in kleine stukjes en die includen op plekken waar je ze nodig zal hebben dit werkt vergelijkend op de manier dat je met een template engine zoals pug of ejs een stukje HTML kan schrijven en die in de index kan inladen. Omdat dit HTML is dat vaker terugkomt. De styling voor de footer zal bijvoorbeeld in een aparte file kunnen genaamd: `_footer.scss`
 - Functions
 ```
 ```
@@ -119,12 +132,24 @@ Deze features staan beschreven op: [Less documentation](http://lesscss.org/)
 
 - Variables 
 ```
+@width: 10px;
+@height: @width + 10px;
+
+#header {
+  width: @width;
+  height: @height;
+}
 ```
 - Mixins
 ```
 ``` 
 - Nesting
 ```
+#header {
+  color: black;
+  .navigation {
+    font-size: 12px;
+  }
 ``` 
 - Operators 
 ```
@@ -133,10 +158,22 @@ Deze features staan beschreven op: [Less documentation](http://lesscss.org/)
 ```
 ```
 - Scope
+Net zo als bij Javascript heb je de opties voor global en local scope dit is goed te zien in het volgende voorbeeld: 
 ```
+@var: red;
+
+#page {
+  @var: white;
+  #header {
+    color: @var; // white
+  }
+}
 ```
 - importing/partials
+Ook met Less kan je stukken css schrijven die je op ieder moment in een ander of het zelfde file kan inladen dit kan doormiddel door: 
 ```
+@import "library"; // library.less
+@import "typo.css";
 ```
 
 ### The big difference 
