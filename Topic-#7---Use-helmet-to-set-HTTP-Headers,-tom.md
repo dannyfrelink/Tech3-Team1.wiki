@@ -28,7 +28,14 @@ Ik moet het ook als required aangeven in de index.js
 ```js
 const express = helmet("helmet");
 app.use(helmet());
+X-Powered-By: Express
+
 
 ```
 
+Door het stukje `X-Powered-By: Express` kan een hacker zien dat het een Express server is. Dit kan hij gebruiken om je server aan te vallen.
+
+
 Ook is Express een vereiste, omdat de beveiliging werkt voor servers die geschreven zijn met Express.
+
+Helmet zorgt er dus onder andere voor dat dit niet meer in de header komt te staan.
