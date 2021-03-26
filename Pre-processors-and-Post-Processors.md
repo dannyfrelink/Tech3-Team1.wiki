@@ -52,18 +52,26 @@ De meest 'powerfull' features van sass zijn:
 ( voor meer uitleg over deze features bekijk [Sass: Sass Basics Guide](https://sass-lang.com/guide) )
 
 - Variables 
-
+```
+```
 - Nesting
-
+```
+```
 - Partials
-
-- Modules
-
+```
+```
+- Functions
+```
+```
 - Mixins
-
-- Extend/Inheritance
-
-- Operators 
+```
+```
+- Operators
+```
+``` 
+- Scope
+```
+```
 
 ### Conclusie 
 
@@ -87,6 +95,15 @@ Hieronder een syntax voorbeeld. Let op hoe erg dit op Sass (scss) lijkt.
 Hier zie je een variable genaamd @width in samenwerking met een operator +.
 
 **scss**
+```
+$primary-color: blue;
+$primary-bg: yellow;
+
+body {
+  color: $primary-color;
+  background: $primary-bg;
+}
+```
 
 **css**
 ```
@@ -96,15 +113,61 @@ Hier zie je een variable genaamd @width in samenwerking met een operator +.
 }
 ```
 
+## main features
+Omdat Sass erg lijkt op Less maakt het niet erg uit wat je kiest. Alle features die Sass heeft, heeft Less namelijk ook. <br> 
+Deze features staan beschreven op: [Less documentation](http://lesscss.org/)
+
+- Variables 
+```
+```
+- Mixins
+```
+``` 
+- Nesting
+```
+``` 
+- Operators 
+```
+```
+- Function 
+```
+```
+- Scope
+```
+```
+- importing/partials
+```
+```
+
+### The big difference 
+_The real differences are found instead in the logical functions: LESS gives users the opportunity to only activate mixins when specific situations occur. This is a helpful feature, but it represents the extent of logical links in LESS. SASS, on the other hand, offers loops and case distinctions as known from programming languages._
+
+### Conclusie
+Ik vind de Less documentatie duidelijker en uitgebreider maar dat neemt niks weg van Sass. Sass is namelijk populairder waardoor er iets meer over te vinden is. Voor het project maakt het me niet veel uit wat ik gebruik terwijl de neiging wel meer bij Less ligt omdat Sass al door iedereen wordt gebruikt lijkt het me leuk om dan juist Less te gebruiken. 
+
+### The big difference 
+_The real differences are found instead in the logical functions: LESS gives users the opportunity to only activate mixins when specific situations occur. This is a helpful feature, but it represents the extent of logical links in LESS. SASS, on the other hand, offers loops and case distinctions as known from programming languages._
+
+## Post Processors
+Nadat je, je css heb geschreven kan je ervoor kiezen om het te pre-processen doormiddel van Sass of Less. Wanneer je dat hebt gedaan heb je de optie om je code door een Post-processor te halen die zorgt er namelijk voor dat je code volledig up to date met de beste browser support dit doet hij onder andere door het toevoegen van webkits en kortere code die sneller en beter gelezen worden door de browsers. Het past je code niet aan maar het verbeterd het juist.
+
+Populaire Post processors zijn: Pleeease, CssNext en Bless. <br>
+Voor dit project zal ik de Pleeease processor gebruiken omdat, dat de populairst is. 
+
+**Voor:** 
+
+**Na:** 
+
  
-
-
-
 ## Resources
 [CSS Post-Processors For Beginners: Tips and Resources](https://www.hongkiat.com/blog/css-post-processors-tips-resources/) By Jake Rocheleau in Web Design. Updated on November 1, 2018. <br>
 [CSS preprocessor](https://developer.mozilla.org/en-US/docs/Glossary/CSS_preprocessor) MDN web docs <br>
 [Popular CSS Preprocessors With Examples: Sass, Less & Stylus](https://raygun.com/blog/css-preprocessors-examples/#:~:text=Currently%2C%20the%20three%20most%20popular,and%20with%20their%20own%20syntaxes.) By Anna Monus | Posted May 2, 2018 <br>
-[Sass documentation](https://sass-lang.com/documentation) Sass 
+[Sass documentation](https://sass-lang.com/documentation) Sass <br> 
+[Less documentation](http://lesscss.org/#overview) Less <br>
+[SASS vs. LESS – a comparison of the two preprocessors](https://www.ionos.com/digitalguide/websites/web-development/sass/#:~:text=Both%20preprocessors%20share%20some%20of,Ruby%2C%20while%20LESS%20uses%20JavaScript.&text=SASS%2C%20on%20the%20other%20hand,as%20known%20from%20programming%20languages.) Digital Guide ionos <br>
+[Process CSS with ease](http://pleeease.io/) Pleeease <br>
+[CSS Post-Processors For Beginners: Tips and Resources](https://www.hongkiat.com/blog/css-post-processors-tips-resources/#:~:text=Post%2Dprocessing%20happens%20after%20you,prefixes%20for%20certain%20CSS%20properties.)
 
 
 
