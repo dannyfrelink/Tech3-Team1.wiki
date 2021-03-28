@@ -10,7 +10,7 @@ _You can use node.js to build an 'asset pipeline'. Have a look at some preproces
   - [Main Features Sass](#Main-features-Sass)
 - [Less](#Less)
   - [Main Features Less](#Main-features-Less)
-  - [Before and after Less](#Input-and-after-Output)
+  - [Input and Output](#Input-and-after-Output)
   - [The big difference](#The-big-difference)
 - [Conclusie](#Conclusie)
 - [Post-processors](#Post-processors)
