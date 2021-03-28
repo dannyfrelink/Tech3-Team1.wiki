@@ -9,7 +9,7 @@
 ## Individuele Features 🧑‍💻 
 - [Feature Danny](https://github.com/dannyfrelink/Tech3-Team1/wiki/Profiel-aanmaken)
 - [Feature Tristan](https://github.com/dannyfrelink/Tech3-Team1/wiki/Feature-Tristan)
-- Feature Kathleen
+- [Feature Kathleen](https://github.com/dannyfrelink/Tech3-Team1/wiki/Feature-Kathleen)
 - Feature Tom
 
 ## Code Standards 👨‍💻 
