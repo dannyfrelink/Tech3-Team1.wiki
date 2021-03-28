@@ -75,3 +75,5 @@ X-Permitted-Cross-Domain-Policies: none
 X-XSS-Protection: 
 
 ```
+
+Hoe het komt dat er nu meer regels bij staan, is omdat helmet zorgt dat er standaard 11 opties worden doorgegeven, waaronder het verbergen van de X-Powered-By, maar ook nosniff, wat er voor zorgt dat normaal iemand kan zien aan het aantal bytes van een bestand, wat voor soort bestand het is. Nu kan dat niet meer.
