@@ -16,8 +16,12 @@ Request Method: GET
 Status Code: 304 Not Modified
 Remote Adress: [::1]:4000
 Accept-Ranges:bytes
+X-Powered-By: Express
 ```
 Dit zijn verschillende stukken informatie die bij de request worden vrijgegeven.
+
+Door het stukje `X-Powered-By: Express` kan een hacker zien dat het een Express server is. Dit kan hij gebruiken om je server aan te vallen.
+
 
 Instellingen in deze header zijn belangrijk voor de veiligheid, en daarvoor kan Helmet worden gebruikt.
 
@@ -28,12 +32,11 @@ Ik moet het ook als required aangeven in de index.js
 ```js
 const express = helmet("helmet");
 app.use(helmet());
-X-Powered-By: Express
+
 
 
 ```
 
-Door het stukje `X-Powered-By: Express` kan een hacker zien dat het een Express server is. Dit kan hij gebruiken om je server aan te vallen.
 
 
 Ook is Express een vereiste, omdat de beveiliging werkt voor servers die geschreven zijn met Express.
