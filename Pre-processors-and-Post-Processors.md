@@ -10,7 +10,7 @@ _You can use node.js to build an 'asset pipeline'. Have a look at some preproces
   - [Main Features Sass](#Main-features-Sass)
 - [Less](#Less)
   - [Main Features Less](#Main-features-Less)
-  - [Before and after Less](#Before-and-after-Less)
+  - [Before and after Less](#Input-and-after-Output)
   - [The big difference](#The-big-difference)
 - [Conclusie](#Conclusie)
 - [Post-processors](#Post-processors)
@@ -225,8 +225,70 @@ Ook met Less kan je stukken css schrijven die je op ieder moment in een ander of
 ## The big difference 
 _The real differences are found instead in the logical functions: LESS gives users the opportunity to only activate mixins when specific situations occur. This is a helpful feature, but it represents the extent of logical links in LESS. SASS, on the other hand, offers loops and case distinctions as known from programming languages._ (Digital Guid ionos)
 
-## Before and after Less
-De code hieronder komt uit het team project van 'block tech' 
+## Input and after Output
+Omdat less niet wordt gelezen door browsers zijn hij dit om in normale css.  
+
+**Input** 
+
+```
+.filters-hidden{
+        .positionBottom();
+        background-color: @white-space;
+        top: 0;
+        width: @width;
+        color: @text-color;
+        transform: translateY(-100%);
+        transition: 1s;
+        overflow: hidden;
+        nav{
+            ul{
+                margin-top: 2em;
+                margin-bottom: 2.5em;
+                .flex-box-alignItemsCenter();
+                justify-content: space-evenly;
+                
+                li{
+                    button{
+                        border: none;
+                        border-radius: 3px;
+                        padding: .5em;
+                        background-color:@secondary-color;
+                        color:@primary-color;
+                    }
+                }
+            }
+        }
+    }
+
+```
+**Output**
+```
+.explore .filters-hidden {
+  position: absolute;
+  bottom: 0;
+  background-color: #ffffff;
+  top: 0;
+  width: 100%;
+  color: #000000;
+  transform: translateY(-100%);
+  transition: 1s;
+  overflow: hidden;
+}
+.explore .filters-hidden nav ul {
+  margin-top: 2em;
+  margin-bottom: 2.5em;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.explore .filters-hidden nav ul li button {
+  border: none;
+  border-radius: 3px;
+  padding: 0.5em;
+  background-color: #D3DEFF;
+  color: #5A7DEC;
+}
+```
 
 # Conclusie
 Ik vind de Less documentatie duidelijker en uitgebreider maar dat neemt niks weg van Sass. Sass is namelijk populairder waardoor er iets meer over te vinden is. Voor het project maakt het niet veel uit wat ik gebruik terwijl de keuze wel meer bij Less ligt, omdat Sass al door iedereen wordt gebruikt lijkt het me leuk om dan juist Less te gebruiken. Als aanvulling vind ik de syntax van Less iets meer 'down to earth' 
