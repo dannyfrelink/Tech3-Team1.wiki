@@ -297,15 +297,36 @@ Zoals het gebruik van Mixins lijkt bij Less echt super makkelijk doordat je dus 
 # Post Processors
 Nadat je, je css heb geschreven kan je ervoor kiezen om het te pre-processen doormiddel van Sass of Less. Wanneer je dat hebt gedaan heb je de optie om je code door een post-processor te halen die er voor zorgt dat je code volledig up to date is met de beste browser support dit doet hij onder andere door het toevoegen van webkits en kortere code die sneller en beter gelezen wordt door browsers. Het past je code niet aan maar het verbeterd het juist.
 
-Populaire Post processors zijn: [Pleeease](http://pleeease.io/), [CssNext](https://cssnext.github.io/) en [Bless](https://bestwebhostingaustralia.org/blesscss/).
-Voor dit project zal ik de Pleeease processor gebruiken, omdat die het populairst is. 
+Ik heb besloten om de visual studio code extensie 'Autoprefixer' te gebruiken voor het post-processen van de .less css.
 
 ## Before and after post processing
-Hieronder zie je de css voordat **pleeease** gebruikt is en nadat **pleeease** gebruikt is. De code die te zien is komt uit het team project van 'block tech'.
+Hieronder zie je de less voordat de autoprefixer is gebruikt en nadat autoprefixer is gebruikt. De code die te zien is komt uit het team project van 'block tech'.
 
 **Before:** 
+```
+header{
+    background-color: @primary-color; 
+    width: @width; 
+    height: 10vh;
+    left: 0; 
+    top: 0; 
+    clip-path: polygon(0 0, 100% 100%, 100% 0);
+}
+```
 
 **After:** 
+```
+header{
+    background-color: @primary-color; 
+    width: @width; 
+    height: 10vh;
+    left: 0; 
+    top: 0; 
+    -webkit-clip-path: polygon(0 0, 100% 100%, 100% 0); 
+            clip-path: polygon(0 0, 100% 100%, 100% 0);
+}
+```
+Zo als je ziet heeft de autoprefixer een webkit toegevoegd aan de 'clip-path' property dit heeft waarschijnlijk te maken met het gebruik over verschillende browsers.  
 
  
 ## Resources
