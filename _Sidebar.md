@@ -7,7 +7,7 @@
 - [Style Guide](https://github.com/dannyfrelink/Tech3-Team1/wiki/Style-Guide)
 
 ## Features 🧑‍💻 
-- [Profiel aanmaken](https://github.com/dannyfrelink/Tech3-Team1/wiki/Profiel-aanmaken)
+- [Feature Danny](https://github.com/dannyfrelink/Tech3-Team1/wiki/Profiel-aanmaken)
 - Feature Tristan
 - Feature Kathleen
 - Feature Tom
