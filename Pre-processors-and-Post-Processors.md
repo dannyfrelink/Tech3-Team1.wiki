@@ -226,7 +226,7 @@ Ook met Less kan je stukken css schrijven die je op ieder moment in een ander of
 _The real differences are found instead in the logical functions: LESS gives users the opportunity to only activate mixins when specific situations occur. This is a helpful feature, but it represents the extent of logical links in LESS. SASS, on the other hand, offers loops and case distinctions as known from programming languages._ (Digital Guid ionos)
 
 ## Input and after Output
-Omdat less niet wordt gelezen door browsers zijn hij dit om in normale css.  
+Omdat Less niet wordt gelezen door browsers zet hij dit om in normale css. De code hieronder komt uit ons project.
 
 **Input** 
 
