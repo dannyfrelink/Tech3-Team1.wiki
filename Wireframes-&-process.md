@@ -21,8 +21,5 @@ Na het maken van de style-guide is er een ontwerp gemaakt van hoe de app er 'ong
 ## JavaScript
 - Filter screen overlapt de homescreen
 - Toggle switch 
-- Cards slide
-- Pop up wanneer nog niet ingelogd
-- more...?
 
 ## Result
