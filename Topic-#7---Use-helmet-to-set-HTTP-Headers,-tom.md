@@ -48,3 +48,30 @@ app.use(helmet());
 Ook is Express een vereiste, omdat de beveiliging werkt voor servers die geschreven zijn met Express.
 
 Helmet zorgt er dus onder andere voor dat dit niet meer in de header komt te staan.
+
+De HTTP header van liked ziet er nu zo uit:
+
+```
+Request URL: http://localhost:5555/liked
+Request Method: POST
+Status Code: 200 OK
+Remote Address: [::1]:5555
+Referrer Policy: no-referrer
+Connection: keep-alive
+Content-Length: 12850
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+Content-Type: text/html; charset=utf-8
+Date: Sun, 28 Mar 2021 10:29:53 GMT
+ETag: W/"3232-XMillsZWV4DpqURjQOdSkL1/Ero"
+Expect-CT: max-age=0
+Keep-Alive: timeout=5
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Content-Type-Options: nosniff
+X-DNS-Prefetch-Control: off
+X-Download-Options: noopen
+X-Frame-Options: SAMEORIGIN
+X-Permitted-Cross-Domain-Policies: none
+X-XSS-Protection: 
+
+```
