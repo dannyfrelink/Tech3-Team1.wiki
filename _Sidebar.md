@@ -10,7 +10,7 @@
 - [Feature Danny](https://github.com/dannyfrelink/Tech3-Team1/wiki/Profiel-aanmaken)
 - [Feature Tristan](https://github.com/dannyfrelink/Tech3-Team1/wiki/Feature-Tristan)
 - [Feature Kathleen](https://github.com/dannyfrelink/Tech3-Team1/wiki/Feature-Kathleen)
-- Feature Tom
+- [Feature Tom](https://github.com/dannyfrelink/Tech3-Team1/wiki/Interesses-opgeven)
 
 ## Code Standards 👨‍💻 
 - [Code Standards](https://github.com/dannyfrelink/Tech3-Team1/wiki/Code-Standards)
